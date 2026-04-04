@@ -111,6 +111,7 @@ Passionné par l’intelligence artificielle, je développe des solutions basée
 
 ---
 
-## ⚡ Fun fact
+⚡ Objectif
 
-Je combine IA + vision + data pour résoudre des problèmes concrets 🚀
+Intégrer une équipe Data / IA et contribuer à des projets innovants 🚀
+
