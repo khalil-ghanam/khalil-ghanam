@@ -107,7 +107,7 @@ Passionné par l’intelligence artificielle, je développe des solutions basée
 ## 📫 Me contacter
 
 * 📧 [ghanamkhalil8@gmail.com](mailto:ghanamkhalil8@gmail.com)
-* 🔗 LinkedIn : ([ajoute ton lien ici](https://www.linkedin.com/in/ghanamkhalil/))
+* 🔗 LinkedIn : (https://www.linkedin.com/in/ghanamkhalil/)
 
 ---
 
